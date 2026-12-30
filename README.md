@@ -148,7 +148,6 @@ ros2 launch car_control patrol.launch.py
 │   ├── model.ncnn.param
 │   └── model_ncnn.py
 ├── yolo11s.pt                    # Original YOLO11s weights
-├── documentation.md              # Full technical deep-dive
 └── WIRING.md                     # Full GPIO wiring guide
 ```
 
